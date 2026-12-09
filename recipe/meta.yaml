@@ -1,6 +1,6 @@
 {% set provider = "Grafana" %}
 {% set goname = "github.com/grafana/terraform-provider-"+provider.lower() %}
-{% set version = "4.57.0" %}
+{% set version = "5.2.0" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: 0b9f7b614365b1950c078242f4d924dccd5d40423571fe1461879f04d9fc2a8f
+  sha256: c6542968a063153627baaf54591fce98697784c17cad9b3eec1413facde58019
 
 
 build:
